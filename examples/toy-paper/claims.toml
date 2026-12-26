@@ -1,0 +1,16 @@
+[[claim]]
+id = "half-life"
+statement = "The mass decays with half-life ln2/k = 1.39 for k = 0.5."
+anchor = { file = "paper/main.tex", text = "The total mass decays with half-life" }
+check = "{python} checks/check_half_life.py"
+
+[[claim]]
+id = "diffusion-coefficient"
+statement = "Simulations use D = v0^2/(2 Dr)."
+anchor = { file = "paper/main.tex", text = "D = \\frac{v_0^2}{2 D_r}" }
+check = "{python} checks/check_diffusion.py"
+
+[[claim]]
+id = "simulations-agree"
+statement = "Simulations agree with the analytical solution."
+anchor = { file = "paper/main.tex", text = "Our simulations (ref) agree" }

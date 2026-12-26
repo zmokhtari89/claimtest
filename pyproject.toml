@@ -1,0 +1,25 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "claimtest"
+version = "0.1.0"
+description = "Unit tests for the claims in your paper."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { file = "LICENSE" }
+authors = [{ name = "Zahra Mokhtari" }]
+dependencies = []  # standard library only
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[project.scripts]
+claimtest = "claimtest.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/claimtest"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

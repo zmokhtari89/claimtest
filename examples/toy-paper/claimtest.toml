@@ -1,0 +1,10 @@
+[project]
+name = "Toy paper: damped random walkers"
+root = "."
+manuscript = "paper/main.tex"
+bib = ["paper/refs.bib"]
+code = ["code"]
+claims = "claims.toml"
+python = "python3"
+comment_macros = ["todo", "zm"]
+graphics = ["figs"]

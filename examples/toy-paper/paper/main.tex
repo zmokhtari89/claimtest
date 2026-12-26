@@ -1,0 +1,31 @@
+\documentclass{article}
+\newcommand\todo[1]{\textbf{TODO: #1}}
+\newcommand\zm[1]{[ZM: #1]}
+\begin{document}
+\title{Damped random walkers}
+\maketitle
+
+\section{Model}
+Walkers move with speed $v_0$ and turn with rotational diffusion $D_r$,
+so their persistence length is $\ell_p = v_0 / D_r$~\cite{berg1993random}.
+The density obeys
+\begin{equation}
+  \partial_t \rho = D \Delta \rho - k \rho, \qquad D = \frac{v_0^2}{2 D_r},
+  \label{eq:model}
+\end{equation}
+see Eq.~\eqref{eq:model} and Ref.~\cite{missing2024key}.
+
+\section{Results}
+The total mass decays with half-life $t_{1/2} = \ln 2 / k \approx 1.39$ for $k = 0.5$.
+Our simulations (ref) agree with Eq.~\eqref{eq:solution}.
+\zm{check the value of $k$ used in the runs}
+
+\begin{figure}
+  \includegraphics{decay.png}
+  \caption{\todo{write caption}}
+  \label{fig:decay}
+\end{figure}
+
+\bibliographystyle{plain}
+\bibliography{refs}
+\end{document}
